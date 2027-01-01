@@ -24,7 +24,7 @@ jobs:
           make clean
           make all
       - name: Test rebuilt package data
-        run: pytest
+        run: python -m pytest
       - name: Summarize changes
         run: python scripts/summarize_update.py
       - uses: actions/upload-artifact@v4
